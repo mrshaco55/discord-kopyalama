@@ -34,10 +34,10 @@ print(f"""{Fore.BLUE}
                                                                       
 {Style.RESET_ALL}
 {Fore.YELLOW}> Geliştirici: FERNan256556.{Style.RESET_ALL}
-{Fore.YELLOW}> Dil Desteği: FERNan256556 & Froiex Youtube{Style.RESET_ALL}
+{Fore.YELLOW}> Dil Desteği: FERNan256556 {Style.RESET_ALL}
 
 {Fore.YELLOW}> Orijinal İçerik{Style.RESET_ALL}
-{Fore.YELLOW}> https://github.com/94q/Discord-Server-Cloner#installation{Style.RESET_ALL}
+{Fore.YELLOW}> https://github.com/mrshaco55/discord-kopyalama#installation{Style.RESET_ALL}
         """)
 
 
