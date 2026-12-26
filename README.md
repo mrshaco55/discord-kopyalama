@@ -21,3 +21,20 @@ Kaynak sunucuları ve hedef sunucuları ID ile seçebilme
 Kullanım Amacı
 
 Bu araç, kullanıcıların yalnızca kendilerine ait veya yönetme yetkisine sahip oldukları Discord sunucularını yedeklemek, yeniden oluşturmak veya düzenli bir şekilde aktarım yapmak amacıyla kullanılabilir. Başkasına ait sunucularda yetkisiz işlem yapmak, sunucu verilerini silmek veya hesap güvenliğini riske atmak kesinlikle önerilmez.
+
+**Kullanım**
+
+1-Klasör içerisinde bulunan PythonInstaller ile pythonu kurun.
+
+2-Adres çubuğuna "cmd" yazıp açılan konsola aşağıda bulunan kodları yapıştırın.
+
+pip install --user discord
+pip install --user colorama
+pip install --user psutil
+pip install --user pypresence
+
+3-Açtığınız CMD'yi kapatıp aynı şekilde tekrardan açın.
+
+4-Uygulamayı çalıştırın.
+
+> python main.py
